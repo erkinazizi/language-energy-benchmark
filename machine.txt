@@ -1,0 +1,11 @@
+model: Mac16,13
+cpu: Apple M4
+memory_bytes: 17179869184
+performance_cores: 4
+efficiency_cores: 6
+macos: 27.2.1
+Now drawing from 'AC Power'
+ lowpowermode         0
+openjdk version "25.0.5.1" 2026-11-17 LTS
+Python 3.9.6
+Apple clang version 21.0.0 (clang-2100.5.3.3)

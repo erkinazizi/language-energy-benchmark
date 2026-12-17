@@ -1,0 +1,20 @@
+{
+ "platform": "macOS-27.2.1-arm64-arm-64bit",
+ "machine": "arm64",
+ "cores": 10,
+ "python": "3.9.6",
+ "numpy": "2.0.2",
+ "java": "openjdk version \"25.0.5.1\" 2026-11-17 LTS\nOpenJDK Runtime Environment Temurin-25.0.5.1+2 (build 25.0.5.1+2-LTS)\nOpenJDK 64-Bit Server VM Temurin-25.0.5.1+2 (build 25.0.5.1+2-LTS, mixed mode, sharing)",
+ "cxx": "Apple clang version 21.0.0 (clang-2100.5.3.3)",
+ "cpu": "Apple M4",
+ "start": "2026-12-16T21:16:41+0300",
+ "sizes": {
+  "nbody": 1000000,
+  "matmul": 500,
+  "sieve": 40000000,
+  "quicksort": 2000000,
+  "hashmap": 8000000
+ },
+ "reps": 30,
+ "end": "2026-12-16T21:30:55+0300"
+}
